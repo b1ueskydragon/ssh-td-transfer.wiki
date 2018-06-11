@@ -1,0 +1,1 @@
+<a href="https://techblog.gmo-ap.jp/2016/09/30/mac%E3%81%8B%E3%82%89embulk%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6tresuredata%E3%81%B8%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E8%BB%A2%E9%80%81%E3%82%92%E6%A5%BD%E3%80%85%E8%A1%8C%E3%81%86/">td-plugin</a>
