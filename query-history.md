@@ -1,2 +1,5 @@
-`select count(1) from ${TB_NAME} where TD_TIME_RANGE(time, '2018-06-12 JST');`
+```
+select count(1) from ${TB_NAME} where TD_TIME_RANGE(time, '2018-06-12 JST');
+```
+
 (注)time 形式は該当ファイルの date 形式に合わせて発行したもの
